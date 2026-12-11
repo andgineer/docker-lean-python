@@ -11,7 +11,7 @@ This repository provides a lightweight Docker base image (`andgineer/lean-python
 ### Base Image (Dockerfile)
 
 The main Dockerfile creates a minimal Python environment with:
-- **Alpine Linux 3.22** as the base
+- **Alpine Linux 3.25** as the base
 - **Non-root user**: `leanpython` (member of `appgroup`) for security
 - **uv package manager**: Installed in `/home/leanpython/.local/bin` with a pre-created venv at `/home/leanpython/.venv`
 - **Working directory**: `/app` (owned by leanpython user)
